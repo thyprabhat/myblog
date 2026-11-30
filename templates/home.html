@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% from "macros.html" import art_img %}
+{% block content %}
+  <section class="hello">
+    <h1>Notes on travel, habits, and <em>the light I chase with a camera.</em></h1>
+    <p>I'm Prabhat. This site is my public notebook: short essays, book notes, the odd poem in Hindi, and photographs taken on a Sony α6300 wherever I happen to be walking.</p>
+  </section>
+
+  <h2 class="section-label"><span>photos</span><a href="photos.html">all photos →</a></h2>
+  <div class="reel">
+    <button class="reel-btn prev" type="button" aria-label="Scroll photos left" hidden>←</button>
+    <ul class="strip" id="strip" aria-label="Photos"></ul>
+    <button class="reel-btn next" type="button" aria-label="Scroll photos right" hidden>→</button>
+  </div>
+{% if latest %}
+  <h2 class="section-label"><span>latest</span></h2>
+  <a class="featured{% if not latest.art %} text-only{% endif %}" href="posts/{{ latest.slug }}.html">
+    {% if latest.art %}{{ art_img(latest.art, root, eager=True) }}{% endif %}
+    <div>
+      <span class="mono">{% if latest.place %}{{ latest.place | lower }} · {% endif %}{{ latest.date }} · {{ latest.minutes }} min read</span>
+      <h3>{{ latest.title }}</h3>
+      <p>{{ latest.summary }}</p>
+    </div>
+  </a>
+{% endif %}
+{% if groups %}
+  <h2 class="section-label"><span>writing</span></h2>
+{% for g in groups %}
+  <ul class="posts">
+{% for p in g.posts %}    <li><a href="posts/{{ p.slug }}.html"><time datetime="{{ p.date }}">{{ p.date }}</time><span>{{ p.title }}</span></a></li>
+{% endfor %}  </ul>
+{% if g.art %}  <figure class="art-break">{{ art_img(g.art, root, strip=True) }}<figcaption>{{ g.art.title | lower }}</figcaption></figure>
+{% endif %}{% endfor %}
+{% endif %}
+{% endblock %}
+{% block after %}
+<script src="assets/photos.js"></script>
+<script>
+  // One scrolling row of every photo, featured ones first. Each opens large on the photos page.
+  const FLIP = {{ 'true' if site.flip_photos else 'false' }};
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const all = [...(window.PHOTOS || [])].sort((a, b) => b.featured - a.featured);
+  const strip = document.getElementById("strip");
+  strip.innerHTML = all.map((p) => {
+    const art = FLIP && p.art;
+    const meta = [p.location, p.category && p.category.toLowerCase(), p.focal, p.aperture].filter(Boolean).join(" · ");
+    return `<li><a href="photos.html#${p.id}" style="--r:${(p.w / p.h).toFixed(4)}">` +
+      `<img src="${art ? p.art : p.thumb}" alt="${esc(p.title)}${art ? ", illustrated" : ""}" width="${p.w}" height="${p.h}" loading="lazy">` +
+      `<span class="strip-cap">${esc(p.title)}${meta ? `<small>${esc(meta)}</small>` : ""}</span></a></li>`;
+  }).join("");
+  // Arrow buttons for mouse users; touch and trackpads simply scroll
+  const prev = document.querySelector(".reel-btn.prev"), next = document.querySelector(".reel-btn.next");
+  const update = () => {
+    prev.hidden = strip.scrollLeft < 8;
+    next.hidden = strip.scrollLeft + strip.clientWidth > strip.scrollWidth - 8;
+  };
+  prev.addEventListener("click", () => strip.scrollBy({ left: -strip.clientWidth * .8, behavior: "smooth" }));
+  next.addEventListener("click", () => strip.scrollBy({ left: strip.clientWidth * .8, behavior: "smooth" }));
+  strip.addEventListener("scroll", update, { passive: true });
+  window.addEventListener("resize", update);
+  update();
+</script>
+{% endblock %}

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{% block title %}{{ site.author }} · {{ site.title }}{% endblock %}</title>
+<meta name="description" content="{% block description %}{{ site.description }}{% endblock %}">
+<meta property="og:title" content="{{ self.title() }}">
+<meta property="og:description" content="{{ self.description() }}">
+<link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="{{ root }}feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;1,400&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&family=Tiro+Devanagari+Hindi:ital@0;1&family=Noto+Sans+Devanagari:wght@400;500&display=swap">
+<link rel="stylesheet" href="{{ root }}assets/style.css">
+<script src="{{ root }}assets/site.js"></script>
+</head>
+<body>
+<div class="wrap{% block wrapclass %}{% endblock %}">
+  <header class="site-head">
+    <a class="logo" href="{{ root }}index.html"><b>~/</b>{{ site.handle }}<span class="lamp" aria-hidden="true"></span></a>
+    <nav>
+      <a href="{{ root }}index.html"{% if nav == 'posts' %} aria-current="page"{% endif %}>/posts</a>
+      <a href="{{ root }}photos.html"{% if nav == 'photos' %} aria-current="page"{% endif %}>/photos</a>
+      <a href="{{ root }}about.html"{% if nav == 'about' %} aria-current="page"{% endif %}>/about</a>
+      <button class="theme-btn" type="button">◑ paper</button>
+    </nav>
+  </header>
+{% block content %}{% endblock %}
+  <footer class="site-foot">{% block footer %}<span>© {{ year }} {{ site.author | lower }} · photos all rights reserved</span><span><a href="{{ root }}feed.xml">rss</a> · no trackers</span>{% endblock %}</footer>
+</div>
+{% block after %}{% endblock %}
+</body>
+</html>

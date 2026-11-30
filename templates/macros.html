@@ -1,0 +1,4 @@
+{# An illustration, cropped by CSS; "focus" keeps the interesting part in frame. #}
+{% macro art_img(a, root, eager=False, strip=False) -%}
+<img src="{{ root }}art/{{ a.id }}.svg" alt="{{ a.alt }}" width="1500" height="1000" style="object-position: {{ (strip and a.focus_strip) or a.focus or 'center' }}"{% if not eager %} loading="lazy"{% endif %}>
+{%- endmacro %}

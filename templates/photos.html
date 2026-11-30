@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block title %}Photos · {{ site.author }}{% endblock %}
+{% block description %}Photographs by {{ site.author }}, taken on a Sony α6300.{% endblock %}
+{% block wrapclass %} wide{% endblock %}
+{% block content %}
+  <section class="page-intro">
+    <div>
+      <h1>Photographs</h1>
+      {% if site.flip_photos %}<p>Every photo here first appears as an illustration of itself. Click one to flip it over and see the real photograph, then click again to see it large with the lens and settings I used. More on Instagram as{% else %}<p>Click any photo to see it large, along with where I took it and the lens and settings I used. More on Instagram as{% endif %} <a class="ig" href="https://www.instagram.com/snaps.pr/" target="_blank" rel="noopener">@snaps.pr</a>.</p>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Filter by category"></div>
+  </section>
+
+  <div class="gallery" id="gallery"></div>
+{% endblock %}
+{% block footer %}<span>© {{ year }} {{ site.author | lower }} · all rights reserved, please ask before reusing</span><span>←/→ to browse · esc to close</span>{% endblock %}
+{% block after %}
+<dialog class="lightbox" id="lightbox" aria-label="Photo viewer" tabindex="-1">
+  <div class="lb">
+    <div class="lb-stage">
+      <img alt="">
+      <button class="lb-prev" type="button" aria-label="Previous photo">←</button>
+      <button class="lb-next" type="button" aria-label="Next photo">→</button>
+    </div>
+    <aside class="lb-info">
+      <button class="lb-close" type="button" aria-label="Close">×</button>
+      <h2></h2>
+      <p class="where"></p>
+      <dl class="exif"></dl>
+      <div class="lb-count"></div>
+    </aside>
+  </div>
+</dialog>
+
+<script>window.FLIP_PHOTOS = {{ 'true' if site.flip_photos else 'false' }};</script>
+<script src="assets/photos.js"></script>
+<script src="assets/gallery.js"></script>
+{% endblock %}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c7d6dc"/><stop offset="1" stop-color="#eef2ee"/></linearGradient>
+    <linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe7e6"/><stop offset="1" stop-color="#9fb6bb"/></linearGradient>
+  </defs>
+  <rect width="1500" height="1000" fill="url(#a)"/>
+  <path d="M0 520 L180 330 L330 460 L520 250 L720 470 L900 360 L1080 480 L1260 300 L1500 500 V540 H0Z" fill="#6f8790"/>
+  <path d="M0 540 L0 500 L120 470 L260 520 L400 480 L600 525 L820 490 L1000 530 L1200 495 L1500 530 V540Z" fill="#3e5a4f"/>
+  <rect y="540" width="1500" height="460" fill="url(#b)"/>
+  <g opacity=".35" transform="matrix(1 0 0 -1 0 1080)"><path d="M0 520 L180 330 L330 460 L520 250 L720 470 L900 360 L1080 480 L1260 300 L1500 500 V540 H0Z" fill="#6f8790"/></g>
+  <path d="M0 540 L1500 540 L1500 560 L0 560Z" fill="#3e5a4f" opacity=".5"/>
+  <path d="M640 720 L860 720 L820 742 L676 742Z" fill="#7a4b2e"/>
+  <rect x="742" y="650" width="4" height="70" fill="#3a2a20"/>
+</svg>

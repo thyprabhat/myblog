@@ -1,0 +1,22 @@
+[
+  {"id": "finland-lakeland", "place": "Finland", "title": "Midnight sun, lakeland", "focus": "center 62%", "alt": "Red cabin and sauna by a still lake under a low sun, spruce forest reflected in the water"},
+  {"id": "finland-aurora", "place": "Finland", "title": "Aurora over Lapland", "focus": "center 38%", "alt": "Green aurora over a snowy spruce forest and a lit cabin", "focus_strip": "center 30%"},
+  {"id": "greece-santorini", "place": "Greece", "title": "Santorini evening", "focus": "center 42%", "alt": "White cliffside village with blue domes above the evening sea", "focus_strip": "center 55%"},
+  {"id": "greece-temple", "place": "Greece", "title": "Temple on the headland", "focus": "center 48%", "alt": "Columned temple on a headland against the setting sun"},
+  {"id": "india-kerala", "place": "India", "title": "Kerala backwaters", "focus": "center 52%", "alt": "Thatched houseboat on misty backwaters framed by coconut palms", "focus_strip": "center 60%"},
+  {"id": "india-varanasi", "place": "India", "title": "Varanasi ghats at dusk", "focus": "center 46%", "alt": "Riverside ghats at dusk with boats and floating lamps", "focus_strip": "center 78%"},
+  {"id": "lisbon-rooftops", "place": "Portugal", "title": "Lisbon rooftops", "focus": "center 72%", "alt": "Terracotta rooftops with a yellow tram", "focus_strip": "center 80%"},
+  {"id": "dusk-mountains", "place": "", "title": "Mountains at dusk", "focus": "center 62%", "alt": "Layered mountain ridges under a dusk sky"},
+  {"id": "calm-sea", "place": "", "title": "One sail, no wind", "focus": "center 58%", "alt": "Small sailboat on a calm sea"},
+  {"id": "balcony-leaves", "place": "", "title": "Balcony leaves", "focus": "center 50%", "alt": "Large green leaves and a terracotta pot"},
+  {"id": "desk-notebook", "place": "", "title": "Notebook and coffee", "focus": "center 50%", "alt": "Open notebook, pen and coffee on a desk"},
+  {"id": "desert-dunes", "place": "Morocco", "title": "Two walkers, one dune", "focus": "center 60%", "alt": "Two small figures on a desert dune at sunset"},
+  {"id": "mountain-lake", "place": "", "title": "Still water", "focus": "center 54%", "alt": "Mountains reflected in a still lake with a small boat"},
+  {"id": "foggy-oak", "place": "", "title": "The lone oak", "focus": "center 58%", "alt": "A single tree in a foggy field"},
+  {"id": "reading-lamp", "place": "", "title": "Reading by lamplight", "focus": "center 62%", "focus_strip": "center 62%", "alt": "Open book on a stack of books under a desk lamp at night, tea beside it"},
+  {"id": "candle-dark", "place": "", "title": "A candle in the dark", "focus": "center 48%", "focus_strip": "center 46%", "alt": "A single candle burning in a dark room beside a handwritten page"},
+  {"id": "chai-for-two", "place": "India", "title": "Chai for two", "focus": "center 58%", "focus_strip": "center 66%", "alt": "Two clay cups of steaming chai and biscuits on a ledge under string lights"},
+  {"id": "laptop-night", "place": "", "title": "Late night with a laptop", "focus": "center 48%", "focus_strip": "center 50%", "alt": "A laptop showing code and a chart on a desk at night, city lights in the window"},
+  {"id": "india-kites", "place": "India", "title": "Kites on Independence Day", "focus": "center 45%", "focus_strip": "center 40%", "alt": "Colourful kites and a tricolour flag above old city rooftops"},
+  {"id": "india-powai", "place": "India", "title": "Powai Lake in the monsoon", "focus": "center 55%", "focus_strip": "center 58%", "alt": "Rainy dusk over Powai Lake with hills, campus lights and a student on a bench"}
+]

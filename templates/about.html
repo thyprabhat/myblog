@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}About · {{ site.author }}{% endblock %}
+{% block description %}About Prabhat: IIT Bombay, a semester at Aalto in Finland, books, journaling and photography.{% endblock %}
+{% block content %}
+  <section class="about">
+    <img src="assets/avatar.svg" alt="Portrait of {{ site.author }}">
+    <div class="prose">
+      <p>Hi, I'm Prabhat. I studied engineering at IIT Bombay and spent a semester on exchange at Aalto University in Finland in the spring of 2020, which turned out to be the spring the pandemic arrived. These days I work with data and numbers.</p>
+      <p>Outside work I read a lot, from Asimov to Lovecraft, keep a journal because hindsight is the best teacher I know, and now and then write a poem in Hindi. I've been writing code since I was in class 6, and the old blog even has an R tutorial in it.</p>
+      <p>And I take photographs. I'm an amateur with a Sony α6300, drawn to old windows, brick, birds, signs and the light at the end of the day; many of them are from Finland. {% if site.flip_photos %}On this site every photo first appears as an illustration of itself, so flip one over on the <a href="photos.html">photos page</a> to see the real thing.{% else %}A selection lives on the <a href="photos.html">photos page</a>.{% endif %} More on Instagram as <a href="https://www.instagram.com/snaps.pr/" target="_blank" rel="noopener">@snaps.pr</a>.</p>
+      <p>This is a new home for my old blog. The posts from 2020 came along with me.</p>
+    </div>
+  </section>
+
+  <h2 class="section-label"><span>gear</span></h2>
+  <ul class="gear">
+    <li><span>camera</span><span>Sony α6300 · APS-C, 24.2 MP</span></li>
+  </ul>
+
+  <h2 class="section-label"><span>elsewhere</span></h2>
+  <p class="contact"><a href="https://www.instagram.com/snaps.pr/" target="_blank" rel="noopener">instagram.com/snaps.pr</a></p>
+{% endblock %}

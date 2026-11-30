@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% from "macros.html" import art_img %}
+{% block title %}Not found · {{ site.author }}{% endblock %}
+{% block content %}
+  {% if art %}<figure class="banner">{{ art_img(art, root, eager=True) }}<figcaption>illustration · {{ art.title | lower }}</figcaption></figure>{% endif %}
+  <header class="post-head">
+    <span class="mono">404</span>
+    <h1>This page wandered off.</h1>
+  </header>
+  <p class="prose">It may have moved, or the link has a typo. <a href="{{ root }}index.html">Back to the notebook</a>.</p>
+{% endblock %}

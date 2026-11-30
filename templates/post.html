@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% from "macros.html" import art_img %}
+{% block title %}{{ post.title }} · {{ site.author }}{% endblock %}
+{% block description %}{{ post.summary }}{% endblock %}
+{% block content %}
+  <article{% if post.lang %} lang="{{ post.lang }}"{% endif %}>
+{% if post.art %}    <figure class="banner">{{ art_img(post.art, root, eager=True) }}<figcaption>illustration · {{ post.art.title | lower }}</figcaption></figure>
+{% endif %}    <header class="post-head">
+      <span class="mono">{% if post.place %}{{ post.place | lower }} · {% endif %}<time datetime="{{ post.date }}">{{ post.date }}</time> · {{ post.minutes }} min read</span>
+      <h1>{{ post.title }}</h1>
+    </header>
+    <div class="prose">
+{{ post.html | safe }}
+    </div>
+    <nav class="post-nav">
+      {% if post.newer %}<a href="{{ post.newer.slug }}.html">← {{ post.newer.title }}</a>{% else %}<a href="{{ root }}index.html">← all posts</a>{% endif %}
+      {% if post.older %}<a href="{{ post.older.slug }}.html">{{ post.older.title }} →</a>{% endif %}
+    </nav>
+  </article>
+{% endblock %}

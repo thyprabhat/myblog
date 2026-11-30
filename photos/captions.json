@@ -1,0 +1,86 @@
+{
+  "helsinki-cathedral.jpg": {
+    "title": "Helsinki Cathedral",
+    "category": "Architecture",
+    "location": "Helsinki",
+    "featured": true,
+    "art": "helsinki-cathedral"
+  },
+  "blue-portrait.jpg": {
+    "title": "Blue portrait",
+    "category": "Art",
+    "location": "",
+    "featured": false,
+    "art": "blue-portrait"
+  },
+  "brick-window.jpg": {
+    "title": "A window in red brick",
+    "category": "Architecture",
+    "location": "",
+    "featured": false,
+    "art": "brick-window"
+  },
+  "school-crossing.jpg": {
+    "title": "School crossing",
+    "category": "Street",
+    "location": "Finland",
+    "featured": false,
+    "art": "school-crossing"
+  },
+  "mallard.jpg": {
+    "title": "Mallard in the reeds",
+    "category": "Nature",
+    "location": "",
+    "featured": true,
+    "art": "mallard"
+  },
+  "old-powerhouse.jpg": {
+    "title": "The old powerhouse",
+    "category": "Architecture",
+    "location": "",
+    "featured": false,
+    "art": "old-powerhouse"
+  },
+  "weathered-window.jpg": {
+    "title": "Weathered window",
+    "category": "Architecture",
+    "location": "",
+    "featured": false,
+    "art": "weathered-window"
+  },
+  "dandelion.jpg": {
+    "title": "Dandelion clock",
+    "category": "Nature",
+    "location": "",
+    "featured": true,
+    "art": "dandelion"
+  },
+  "clock-tower.jpg": {
+    "title": "Clock tower",
+    "category": "Architecture",
+    "location": "",
+    "featured": false,
+    "art": "clock-tower"
+  },
+  "night-mural.jpg": {
+    "title": "Night crowd",
+    "category": "Street",
+    "location": "",
+    "featured": false,
+    "art": "night-mural"
+  },
+  "sign-climber.jpg": {
+    "title": "Celebration at Eteläsatama",
+    "category": "Street",
+    "location": "Helsinki",
+    "featured": false,
+    "art": "sign-climber"
+  },
+  "sunset-pier.jpg": {
+    "title": "Catching the sunset",
+    "category": "Landscape",
+    "location": "",
+    "featured": false,
+    "art": "sunset-pier"
+  }
+}

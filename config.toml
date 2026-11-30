@@ -1,0 +1,10 @@
+# Site settings. After editing, rebuild (GitHub does it for you on every push).
+title = "Field Notes"
+author = "Prabhat"
+handle = "prabhatr"               # shown in the top-left as ~/prabhatr
+description = "Prabhat's notebook: travel, books, habits and the odd poem, plus photographs taken on a Sony α6300."
+url = "https://home.prabhatr.com" # your domain (used by the RSS feed)
+break_every = 3                   # an illustration appears in the post list after every N posts
+words_per_minute = 200            # for "5 min read"
+illustrated = true                # illustrated banners on posts and breaks in the post list
+flip_photos = false               # true = photos first appear as illustrations that flip to reveal the photo

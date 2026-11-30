@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 1000" preserveAspectRatio="xMidYMid slice">
+  <defs><linearGradient id="k" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9b98a"/><stop offset="1" stop-color="#f6e2c4"/></linearGradient></defs>
+  <rect width="1500" height="1000" fill="url(#k)"/>
+  <circle cx="1150" cy="260" r="60" fill="#fff4e0"/>
+  <path d="M0 620 C300 520 520 560 760 640 S1200 600 1500 520 V1000 H0Z" fill="#d48a52"/>
+  <path d="M0 620 C300 520 520 560 760 640 L760 1000 H0Z" fill="#b96d3c" opacity=".55"/>
+  <path d="M0 800 C260 700 600 720 900 820 S1300 760 1500 700 V1000 H0Z" fill="#c27742"/>
+  <path d="M900 820 C1100 780 1300 760 1500 700 V1000 H900Z" fill="#a85e30" opacity=".6"/>
+  <g fill="#3b2a22"><rect x="560" y="575" width="8" height="26"/><circle cx="564" cy="570" r="6"/><rect x="590" y="585" width="7" height="20"/><circle cx="593" cy="580" r="5"/></g>
+</svg>
